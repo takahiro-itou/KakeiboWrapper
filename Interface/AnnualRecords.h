@@ -15,7 +15,7 @@
 /**
 **      An Interface of AnnualRecords class.
 **
-**      @file       Interface/AnnualRecordsh
+**      @file       Interface/AnnualRecords.h
 **/
 
 #if !defined( HAWRAPPER_INTERFACE_INCLUDED_ANNUAL_RECORDS_H )
