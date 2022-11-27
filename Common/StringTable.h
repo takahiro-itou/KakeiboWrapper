@@ -19,7 +19,7 @@
 **/
 
 #if !defined( HAWRAPPER_COMMON_INCLUDED_STRING_TABLE_H )
-#    define   HAWRAPPER_INTERFACE_
+#    define   HAWRAPPER_COMMON_INCLUDED_STRING_TABLE_H
 
 #pragma     once
 
