@@ -18,11 +18,14 @@
 **      @file       Common/AccountsTypes.h
 **/
 
+#if !defined( HAWRAPPER_COMMON_INCLUDED_ACCOUNTS_TYPES_H )
+#    define   HAWRAPPER_COMMON_INCLUDED_ACCOUNTS_TYPES_H
+
 #pragma     once
 
 #include    "HouseholdAccounts/Common/AccountsTypes.h"
 
-namespace  AccountsWrapper  {
+namespace  Wrapper  {
 
 public  enum class  ErrCode
 {
@@ -33,4 +36,6 @@ public  enum class  ErrCode
     ERR_INDEX_OUT_OF_RANGE  = HouseholdAccounts::ERR_INDEX_OUT_OF_RANGE
 };
 
-}   //  End of namespace  AccountsWrapper
+}   //  End of namespace  Wrapper
+
+#endif
