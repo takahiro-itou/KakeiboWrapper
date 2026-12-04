@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+
+  <ItemGroup>
+    <ClInclude Include="..\Wrapper\PreCompile.h" />
+    <ClInclude Include="..\Wrapper\Resource.h" />
+
+    <ClInclude Include="..\Wrapper\Common\AccountsConst.h" />
+    <ClInclude Include="..\Wrapper\Common\AccountsTypes.h" />
+    <ClInclude Include="..\Wrapper\Common\ArrayUtils.h" />
+    <ClInclude Include="..\Wrapper\Common\DecimalCurrency.h" />
+    <ClInclude Include="..\Wrapper\Common\FilePathUtils.h" />
+    <ClInclude Include="..\Wrapper\Common\ManagedDate.h" />
+    <ClInclude Include="..\Wrapper\Common\TextOperation.h" />
+
+    <ClInclude Include="..\Wrapper\DocCls\BookCategory.h" />
+    <ClInclude Include="..\Wrapper\DocCls\CategoryManager.h" />
+    <ClInclude Include="..\Wrapper\DocCls\CategoryWiseAggregates.h" />
+    <ClInclude Include="..\Wrapper\DocCls\StringTable.h" />
+
+    <ClInclude Include="..\Wrapper\Interface\AccountBook.h" />
+    <ClInclude Include="..\Wrapper\Interface\AggregateData.h" />
+    <ClInclude Include="..\Wrapper\Interface\AnnualRecords.h" />
+    <ClInclude Include="..\Wrapper\Interface\Receipt.h" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClCompile Include="..\Wrapper\AssemblyInfo.cpp" />
+    <ClCompile Include="..\Wrapper\PreCompile.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+
+    <ClCompile Include="..\Wrapper\Common\DecimalCurrency.cpp" />
+    <ClCompile Include="..\Wrapper\Common\FilePathUtils.cpp" />
+    <ClCompile Include="..\Wrapper\Common\ManagedDate.cpp" />
+    <ClCompile Include="..\Wrapper\Common\TextOperation.cpp" />
+
+    <ClCompile Include="..\Wrapper\DocCls\BookCategory.cpp" />
+    <ClCompile Include="..\Wrapper\DocCls\CategoryManager.cpp" />
+    <ClCompile Include="..\Wrapper\DocCls\CategoryWiseAggregates.cpp" />
+    <ClCompile Include="..\Wrapper\DocCls\StringTable.cpp" />
+
+    <ClCompile Include="..\Wrapper\Interface\AccountBook.cpp" />
+    <ClCompile Include="..\Wrapper\Interface\AggregateData.cpp" />
+    <ClCompile Include="..\Wrapper\Interface\AnnualRecords.cpp" />
+    <ClCompile Include="..\Wrapper\Interface\Receipt.cpp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Text Include="..\Wrapper\ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\Wrapper\app.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\Wrapper\app.ico" />
+  </ItemGroup>
+
+</Project>
