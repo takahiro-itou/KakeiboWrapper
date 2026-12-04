@@ -1,9 +1,16 @@
 
 syntax: glob
+Debug/
+Release/
+ipch/
+bin/
+obj/
+
+*.sdf
+*.suo
 
 syntax: regexp
 ^\.git/
-
-subinclude:Core/.hgignore
-subinclude:View/.hgignore
+^Core/Lib/Tests/.git
+^\.vs/
 
