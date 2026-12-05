@@ -26,9 +26,6 @@
 
   <ItemGroup>
     <ClCompile Include="..\Wrapper\AssemblyInfo.cpp" />
-    <ClCompile Include="..\Wrapper\PreCompile.cpp">
-      <PrecompiledHeader>Create</PrecompiledHeader>
-    </ClCompile>
 
     <ClCompile Include="..\Wrapper\Common\DecimalCurrency.cpp" />
     <ClCompile Include="..\Wrapper\Common\FilePathUtils.cpp" />
